@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/nfenske/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.2.3/skills/engineering/setup-matt-pocock-skills/**)",
+      "Read(//home/nfenske/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.2.3/skills/engineering/grill-with-docs/**)"
+    ]
+  }
+}

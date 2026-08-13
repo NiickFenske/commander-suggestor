@@ -1,0 +1,3 @@
+# Use Scryfall's public API as the primary card data source
+
+We need Commander-legal card data (color identity, legality, printings) plus enough signal to support power-bracket, theme, and popularity-based ranking. We considered EDHREC (the richest popularity/theme/salt data, but no official public API — would require scraping) and a hand-curated bundled dataset (full control, but a maintenance burden that grows with every new set). We chose Scryfall's public REST API: it's official, well-documented, CORS-friendly, and requires no API key. Gaps in Scryfall's data (e.g. salt score, if unavailable) will be filled with a small supplementary dataset rather than switching primary sources.
